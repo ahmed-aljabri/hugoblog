@@ -4,6 +4,7 @@ title: "Dethroning TCP From The Web?"
 date: 2023-12-23T10:23:33+04:00
 draft: false
 toc: false
+readingTime: true
 featured_image: small.jpg
 tags:
   - HTTP3

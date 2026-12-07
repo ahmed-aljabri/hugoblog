@@ -1,0 +1,20 @@
+/* Project overrides layered on top of the Astatine theme's style.css */
+
+/* Keep images true-to-source in dark mode.
+   The theme applies `dark:brightness-[.8] dark:contrast-125` to every <img>,
+   which dims the avatar and photos. Cancel that so images look identical
+   in light and dark mode. */
+.dark img,
+html.dark img {
+  filter: none !important;
+}
+
+/* In dark mode, back content images with a light card so transparent
+   diagrams (dark lines on no background) stay readable against the dark page.
+   Opaque screenshots simply get a subtle matte. The avatar and list images
+   live outside .article-content, so they're untouched. */
+.dark .article-content img {
+  background: #f4f4f5;
+  padding: 0.5rem;
+  border-radius: 0.375rem;
+}

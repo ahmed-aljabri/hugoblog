@@ -3,6 +3,7 @@ title: "To ABC or not to ABC?"
 date: 2026-04-05
 description: "RFC 3465 / ABC is yet to make the TCP standard, yet it is deployed (with variation) in notable TCP stacks - what does that mean for new TCP extensions like TARR?"
 tags: ["TCP", "congestion-control", "protocols", "networking"]
+readingTime: true
 draft: false
 ---
 
