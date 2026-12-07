@@ -8,12 +8,12 @@ imgname:
   alt: "Portrait of Ahmed Al-Jabri"
   type: image/jpeg
 # Job title / role, shown under your name
-personal_title: "MPhil student, Advanced Computer Science · University of Cambridge"
+personal_title: "PhD candidate in Computer Science · University of Cambridge"
 # Address block (you can list multiple). Leave fields you don't want blank.
 address:
   -
     name: Cambridge, UK
-    email: contact@ahmedaljabri.blog
+    email: azha2@cam.ac.uk
 
 # === Optional ===
 # "rel=me" links for identity verification (IndieWeb)
@@ -26,11 +26,3 @@ sameas:
 # publications:
 ---
 
-I'm a graduate student at the University of Cambridge pursuing an MPhil in
-Advanced Computer Science. My interests are in network architectures, protocol
-engineering, privacy, and secure programming.
-
-This is my portfolio and personal blog, where I write about technologies I find
-interesting and document ideas and designs for some of my projects. Head to the
-[blog](/posts/) or [notes](/notes/) to read more, or the [about](/about/) page
-to learn more about me.

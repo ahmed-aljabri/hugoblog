@@ -1,4 +1,4 @@
-baseURL = 'http://ahmed-aljabri.github.io/'
+baseURL = 'https://ahmedaljabri.blog/'
 languageCode = 'en-us'
 title = 'Ahmed Al-Jabri'
 theme = "hugo-astatine-theme"
