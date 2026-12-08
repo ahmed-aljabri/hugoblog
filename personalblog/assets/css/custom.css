@@ -18,3 +18,7 @@ html.dark img {
   padding: 0.5rem;
   border-radius: 0.375rem;
 }
+
+@font-face{font-family:"Martel Sans";font-weight:400;font-display:swap;src:url("/fonts/martel-sans-400.woff2") format("woff2");}
+@font-face{font-family:"Martel Sans";font-weight:700;font-display:swap;src:url("/fonts/martel-sans-700.woff2") format("woff2");}
+body{font-family:"Martel Sans",system-ui,sans-serif;}
