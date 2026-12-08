@@ -1,0 +1,12 @@
+{{ define "main" }}
+{{ partial "breadcrumb.html" . }}
+<article class="project-article">
+  <h1 class="text-2xl font-bold mb-4">{{ .Title }}</h1>
+  {{ range .Params.images }}
+  <img src="{{ . | relURL }}" alt="{{ $.Title }}" class="my-4" />
+  {{ end }}
+  <div class="project-description article-content">
+    {{ .Content }}
+  </div>
+</article>
+{{ end }}

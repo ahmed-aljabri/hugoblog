@@ -1,0 +1,30 @@
+{{/* A project card for the homepage. Blue background matches the theme's
+     publication cards (bg-slate-200 dark:bg-slate-700). Links to the
+     project's own page at .RelPermalink. */}}
+<div class="project-wrapper w-full flex flex-wrap items-center
+            my-1.5 p-2.5 rounded bg-slate-200 dark:bg-slate-700 box-border
+            leading-tight justify-around" id="{{ anchorize .Title }}">
+  {{ with .Params.images }}
+  <div class="project-images flex flex-row basis-1/2 grow gap-4">
+    {{ range . }}
+    <div class="project-image-wrapper shrink-0" style="flex: 1; min-width: 0; max-width: 500px;">
+      <img src="{{ . | relURL }}" alt="{{ $.Title }}"
+           style="width: auto; height: auto; max-width: 100%; object-fit: contain;" />
+    </div>
+    {{ end }}
+  </div>
+  {{ end }}
+  <div class="project-details grow basis-1/2 my-1.5 mx-2">
+    <h3 class="project-title">
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    </h3>
+    {{ with .Description }}
+    <div class="project-description my-1.5 text-base">{{ . }}</div>
+    {{ end }}
+    <a href="{{ .RelPermalink }}"
+       class="project-link inline-block bg-sky-600 dark:bg-sky-700
+              hover:bg-sky-800 dark:hover:bg-sky-500 text-white
+              dark:text-zinc-200 dark:hover:text-gray-800
+              hover:text-gray-900 rounded-sm p-1 border-none">More</a>
+  </div>
+</div>
